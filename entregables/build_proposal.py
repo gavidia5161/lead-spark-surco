@@ -125,8 +125,8 @@ p=doc.add_paragraph()
 p.alignment=WD_ALIGN_PARAGRAPH.CENTER
 p.paragraph_format.space_before=Pt(115)
 p.add_run("Propuesta elaborada por el equipo de desarrollo de LeadSpark\n")
-p.add_run("Curso: ______________________________\n")
-p.add_run("Estudiante: __________________________")
+p.add_run("Curso: Full Stack Jr\n")
+p.add_run("Estudiante: Mario Ricardo Gavidia")
 p=doc.add_paragraph()
 p.alignment=WD_ALIGN_PARAGRAPH.CENTER
 p.paragraph_format.space_before=Pt(32)
